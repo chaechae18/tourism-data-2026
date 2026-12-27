@@ -154,7 +154,7 @@ describe("HomeTab", () => {
     api.listFestivals.mockReturnValue(new Promise((resolve) => { resolveFestivals = resolve; }));
     render(<HomeTab onMapOpen={vi.fn()} />);
 
-    expect(screen.queryByText("예정된 행사가 없어요.")).not.toBeInTheDocument();
+    expect(screen.queryByText("다가올 행사를 기대해 주세요.")).not.toBeInTheDocument();
     expect(screen.queryByText("추천 중인 관광지가 없어요.")).not.toBeInTheDocument();
 
     resolveFestivals([FESTIVAL]);
@@ -166,7 +166,7 @@ describe("HomeTab", () => {
     api.listRecommendedPlaces.mockResolvedValue([]);
     render(<HomeTab onMapOpen={vi.fn()} />);
 
-    expect(await screen.findByText("예정된 행사가 없어요.")).toBeInTheDocument();
+    expect(await screen.findByText("다가올 행사를 기대해 주세요.")).toBeInTheDocument();
     expect(screen.getByText("추천 중인 관광지가 없어요.")).toBeInTheDocument();
   });
 

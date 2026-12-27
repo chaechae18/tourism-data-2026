@@ -255,7 +255,10 @@ export default function HomeTab({ onMapOpen, language: languageProp, popupHidden
           ) : festivalsError ? (
             <p className="text-sm text-[#7c6d61]">{t("common.requestError")}</p>
           ) : festivals.length === 0 ? (
-            <p className="text-sm text-[#7c6d61]">{t("home.noFestival")}</p>
+            <div className="flex items-center gap-3 rounded-lg border border-[#e6ddd2] bg-white p-4">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand-soft text-brand-ink"><CalendarDays aria-hidden="true" size={18} /></div>
+              <p className="min-w-0 break-keep text-sm leading-6 text-[#6f6256]">{t("home.noFestival")}</p>
+            </div>
           ) : (
             festivals.map((festival, index) => {
             const period = formatPeriod(festival.startDate, festival.endDate, t);
