@@ -99,7 +99,7 @@ RECOMMENDED_PLACES = {
         "ja": "水路に杯を浮かべた新羅貴族の宴の跡。\n今は曲がりくねった石の水路だけが残ります。",
         "zh": "新罗贵族在水道上流觞饮酒的宴游之地。\n如今只剩下蜿蜒的石制水渠。",
     },
-    "경주엑스포대공원": {
+    "경주APEC기념공원": {
         "ko": "경주타워와 정원이 있는 문화 공원.\n밤에는 타워 벽면에 미디어 아트를 띄웁니다.",
         "en": "A culture park around Gyeongju Tower.\nAt night media art plays across the tower wall.",
         "ja": "慶州タワーと庭園がある文化公園。\n夜はタワーの壁面にメディアアートが映し出されます。",
